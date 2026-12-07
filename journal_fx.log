@@ -153,3 +153,8 @@
 2026-12-03 04:41:38,307  INFO       2026-11 maj 10.9480 -> 10.6519 (provisoire -> definitif)
 2026-12-03 04:41:38,307  INFO       2026-12 cree (provisoire, 10.9240)
 2026-12-03 04:41:38,307  INFO     Ecrit : /home/runner/work/referentiel-fx/referentiel-fx/master_data_fx.csv (36 mois)
+2026-12-07 16:45:58,700  INFO     === Mise a jour du referentiel FX MAD/EUR ===
+2026-12-07 16:45:58,700  INFO     Interrogation de la source yahoo (2026-09-01 -> 2026-12-07)
+2026-12-07 16:45:58,859  INFO     Source yahoo : 70 cours quotidiens, 5 mois
+2026-12-07 16:45:58,859  INFO       2026-12 maj 10.9240 -> 11.0150 (provisoire -> provisoire)
+2026-12-07 16:45:58,860  INFO     Ecrit : /home/runner/work/referentiel-fx/referentiel-fx/master_data_fx.csv (36 mois)
