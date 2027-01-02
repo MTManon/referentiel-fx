@@ -1,6 +1,6 @@
 {
   "voyant_global": "OK",
-  "date_controle": "2026-12-28T13:59:24",
+  "date_controle": "2027-01-02T11:58:49",
   "controles": [
     {
       "code": "C1",
@@ -34,7 +34,7 @@
     },
     {
       "code": "C6",
-      "libelle": "Mois clos 2026-11 present",
+      "libelle": "Mois clos 2026-12 present",
       "valeur": true,
       "statut": "OK"
     }
